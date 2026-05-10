@@ -1,0 +1,20 @@
+h1{
+    color:cadetblue;
+}
+
+.paper{
+ height: 200px;
+    width: 200px;
+    object-fit: contain;
+}
+.rock{
+ height: 200px;
+    width: 200px;
+    object-fit: contain;
+}
+.scisor{
+ height: 200px;
+ width: 200px;
+ object-fit: contain;
+ 
+}
