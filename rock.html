@@ -1,18 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>rockPapersScisor</title>
+   
+    <title>ROck</title>
     <link rel="stylesheet" href="rock.css">
+
 </head>
 <body>
-    <h1>Rock Paper Scisor</h1>
-        <div class="photo">
-            <div ><img class="paper"src="images/paper.png" alt="Paper"/></div>
-            <div><img  class="rock"src="images/rock.png" alt="Rock"/></div>
-            <div ><img class="scisor" src="images/scissors.png" alt="Scissors"/></div>
-        </div>
-        <script src="rock.js"></script>
+    <h1>Welcom to Rock Paper Scisor Game</h1>
+<div class="container">
+    <div class="image" id="paper"><img src="images/paper.png" alt="Paper"/></div>
+    <div class="image" id="rock"><img src="images/rock.png" alt="Rock"/></div>
+    <div class="image" id="scisor"><img src="images/scissors.png" alt="Scissors"/></div>
+</div>
+
+<div class="score-board">  <!--score board-->
+    <div class="youDiv">  <!--mine-->
+       <p class="userScore">0</p>
+       <p class="you">You</p>
+   </div>
+   <div class="compDiv"><!--computers's-->
+        <p class="compScore">0</p>
+        <p class="comp">Computer</p>
+   </div>
+  
+</div> <div class="msg-container">
+    <p id="msg">play you move</p>
+   </div>
+    <script src="rock.js"></script>
 </body>
 </html>
